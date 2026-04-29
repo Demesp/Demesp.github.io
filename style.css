@@ -1,0 +1,29 @@
+/* 全体のベースを整える */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    color: #333;
+}
+
+/* ヘッダーを現代風に配置 */
+header {
+    display: flex; /* 横並びにする魔法の言葉 */
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background: #f4f4f4;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px; /* メニューの間隔 */
+}
+
+/* メインコンテンツの幅を制限 */
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 20px;
+}
