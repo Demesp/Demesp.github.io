@@ -1,0 +1,4 @@
+# よくある除外対象
+.vscode/
+node_modules/
+.DS_Store
